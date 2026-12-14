@@ -8,79 +8,88 @@
 
 <img src="./mountain.gif" width="480"/>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0D1117&height=190&section=header&text=dhruv&fontSize=44&fontColor=B5EAD7&animation=fadeIn&fontAlignY=38&desc=agentic%20ai%20%C2%B7%20rag%20%C2%B7%20computer%20vision&descAlignY=58&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=Hi%20there,%20I'm%20Dhruv!%20👋&fontSize=32&fontColor=B5EAD7&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3200&pause=900&color=B5EAD7&center=true&vCenter=true&width=560&lines=listen+%26+see;shipping+code;clean+commits%2C+zero+regrets;always+tinkering+on+something+new" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=B5EAD7&center=true&vCenter=true&width=650&lines=CS+Student+%40+VIT+Bhopal+%7C+Class+of+2027;Building+Agentic+AI+%2B+RAG+%2B+Computer+Vision;1st+of+2000%2B+teams+%40+InvokED+5.0;GSSoC+2026+Contributor" alt="Typing SVG" />
 
 </div>
 
-<br/>
+## 👨‍💻 About Me
 
-## ⚙️ core_stack
+```python
+class Dhruv:
+    def __init__(self):
+        self.role       = "B.Tech CSE Student @ VIT Bhopal (2023 – 2027)"
+        self.experience = "Ex AI System Intern @ ShikshaLokam"
+        self.builds     = ["Guru Sikshan 📚", "Context Weaver 🕸️", "RoadIQ 🛣️"]
+        self.win        = "1st of 2000+ teams, InvokED 5.0 🏆"
+
+    def say_hi(self):
+        return "listen & see. shipping code."
+```
+
+## 🛠️ Tech Stack
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-**Frameworks & Libraries**
+**AI & ML**
+
+![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge)
+![LangChain](https://img.shields.io/badge/LangChain-161B22?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-161B22?style=for-the-badge)
+![RAGFlow](https://img.shields.io/badge/RAGFlow-161B22?style=for-the-badge)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+**Backend & Infra**
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Scikit--learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-
-**Infra & Tools**
-
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🤖 ai_ml_stack
+## 🚀 Featured Projects
 
-![Agentic_AI](https://img.shields.io/badge/Agentic_AI-161B22?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-161B22?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-161B22?style=for-the-badge)
-![RAGFlow](https://img.shields.io/badge/RAGFlow-161B22?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-161B22?style=for-the-badge)
-![LlamaParse](https://img.shields.io/badge/LlamaParse-161B22?style=for-the-badge)
-![Sarvam_AI](https://img.shields.io/badge/Sarvam_AI-161B22?style=for-the-badge)
-![Sentence--Transformers](https://img.shields.io/badge/Sentence--Transformers-161B22?style=for-the-badge)
-![Deep_Learning](https://img.shields.io/badge/Deep_Learning-161B22?style=for-the-badge)
-![Computer_Vision](https://img.shields.io/badge/Computer_Vision-161B22?style=for-the-badge)
-![YOLO11m](https://img.shields.io/badge/YOLO11m-161B22?style=for-the-badge)
-![BoT--SORT](https://img.shields.io/badge/BoT--SORT-161B22?style=for-the-badge)
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>📚 <a href="https://github.com/druvetron/guru-sikshan-june13">Guru Sikshan</a></h3>
+      <p>RAG platform for personalized teacher training, later scaled to production by ShikshaLokam.</p>
+      <sub><b>RAGFlow · FastAPI · React Native</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🕸️ <a href="https://github.com/druvetron/context-weaver">Context Weaver</a></h3>
+      <p>GitHub bot that risk-scores every pull request and points reviewers to the lines that matter.</p>
+      <sub><b>FastAPI · PostgreSQL · GitHub API</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h3>🛣️ <a href="https://github.com/druvetron/RoadIQ">RoadIQ</a></h3>
+      <p>Computer vision pipeline that detects four traffic violations and generates citations.</p>
+      <sub><b>YOLO11m · BoT-SORT · OpenCV</b></sub>
+    </td>
+  </tr>
+</table>
 
----
+## 🐍 Contribution Snake
 
-## 📂 projects
-
-**Project 01 · Guru Sikshan** — *MFE · FastAPI · RAG · PostgreSQL · Gemini*
-- AI platform for DIET admins to manage teacher rosters & training modules — later scaled to production
-- Backend layer linking a React Native frontend to a RAGFlow pipeline; improved response accuracy **+80%** through prompt design
-- Feedback intelligence system summarizing 100+ raw responses per module into prioritized, actionable issues
-- Secure API gateway with session management, containerized with Docker
-
-**Project 02 · RoadIQ** — *Python · YOLO11m · BoT-SORT · FastAPI · OpenCV · Shapely*
-- Real-time CV pipeline tracking vehicles & passengers with custom filtering to cut false positives
-- Detection engines for four traffic violations — illegal parking, wrong-side driving, missing helmets, triple-riding
-- Automated citation generator + FastAPI analytics dashboard for real-time monitoring and data export
-
----
-
-## 🐍 contribution snake
-
-<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/druvetron/druvetron/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/druvetron/druvetron/output/github-contribution-grid-snake.svg">
   <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/druvetron/druvetron/output/github-contribution-grid-snake.svg">
 </picture>
+
+## 📫 Connect with Me
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dhruv-kumar)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kdhruv512@gmail.com)
+
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=4" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%"/>
