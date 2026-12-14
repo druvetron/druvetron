@@ -10,7 +10,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=180&section=header&text=Hi%20there,%20I'm%20Dhruv!%20👋&fontSize=32&fontColor=B5EAD7&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=B5EAD7&center=true&vCenter=true&width=650&lines=CS+Student+%40+%7C+Class+of+2027;Building+Agentic+AI+%2B+RAG+%2B+Computer+Vision;Problem solving" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=B5EAD7&center=true&vCenter=true&width=650&lines=CS+Student+%7C+Class+of+2027;Building+Agentic+AI+%2B+RAG+%2B+Computer+Vision;Problem+Solving" alt="Typing SVG" />
 
 </div>
 
