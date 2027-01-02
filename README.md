@@ -59,9 +59,10 @@ class Dhruv:
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>📚 <a href="https://github.com/druvetron/guru-sikshan-june13">Guru Sikshan</a></h3>
-      <p>RAG platform for personalized teacher training, later scaled to production by ShikshaLokam.</p>
-      <sub><b>RAGFlow · FastAPI · React Native</b></sub>
+      <h3>📚 <a href="https://github.com/druvetron/guru-sikshan">Guru Sikshan</a></h3>
+      <p>RAG assistant that answers teachers' questions from textbooks with page citations. Found the right pages for 88% of 50 test questions and refused all 12 off-topic ones.</p>
+      <p><a href="https://druvetron.github.io/guru-sikshan/"><b>▶ Live demo</b></a></p>
+      <sub><b>pgvector · Gemini · Flask · React</b></sub>
     </td>
     <td width="33%" valign="top">
       <h3>🕸️ <a href="https://github.com/druvetron/context-weaver">Context Weaver</a></h3>
